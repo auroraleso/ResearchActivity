@@ -15,3 +15,10 @@ Report and computed results from academic research.
 Academic archive; execution and completeness have not been independently verified. Original files are preserved.
 
 [Back to the scientific profile](https://github.com/auroraleso)
+
+<details>
+<summary>🔒 Open Meow Carlo's classified box</summary>
+
+Access denied. The cat has eaten the authorization form.
+
+</details>
